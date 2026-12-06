@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 19:15 UTC",
+ "generated": "2026-12-06 19:13 UTC",
  "locations": [
   {
    "code": "REMOTE",
@@ -12,23 +12,23 @@
    "n": 66
   },
   {
-   "code": "PHL",
-   "label": "Philadelphia area",
-   "n": 47
-  },
-  {
    "code": "DC",
    "label": "Washington DC metro",
-   "n": 45
+   "n": 40
   },
   {
-   "code": "RDU",
-   "label": "Research Triangle NC",
-   "n": 36
+   "code": "PHL",
+   "label": "Philadelphia area",
+   "n": 39
   },
   {
    "code": "NYC",
    "label": "New York City area",
+   "n": 35
+  },
+  {
+   "code": "RDU",
+   "label": "Research Triangle NC",
    "n": 35
   },
   {
@@ -39,7 +39,7 @@
   {
    "code": "MIA",
    "label": "South Florida",
-   "n": 13
+   "n": 17
   },
   {
    "code": "CAE",
@@ -62,9 +62,14 @@
    "n": 6
   },
   {
+   "code": "PVD",
+   "label": "Providence RI",
+   "n": 6
+  },
+  {
    "code": "BOS",
    "label": "Boston area",
-   "n": 5
+   "n": 4
   },
   {
    "code": "HAN",
@@ -82,11 +87,6 @@
    "n": 3
   },
   {
-   "code": "PVD",
-   "label": "Providence RI",
-   "n": 3
-  },
-  {
    "code": "ATL",
    "label": "Atlanta",
    "n": 1
@@ -99,15 +99,15 @@
   {
    "code": "USOTHER",
    "label": "Elsewhere in the US",
-   "n": 38
+   "n": 40
   },
   {
    "code": "INTL",
    "label": "Outside the US",
-   "n": 4
+   "n": 5
   }
  ],
- "openings": 411,
+ "openings": 442,
  "universities": 27,
  "swept": 76,
  "targets": 88,
@@ -173,8 +173,8 @@
    "portal": "https://irrationallabs.com/our-team/careers/  (no ATS; the page is watched for changes)",
    "watch": {
     "url": "https://irrationallabs.com/our-team/careers/",
-    "hash": "1d994c87f66c09dd",
-    "last_changed": "2026-12-05"
+    "hash": "be24a529cda49067",
+    "last_changed": "2026-12-06"
    }
   },
   {
@@ -428,6 +428,28 @@
    "score": 2,
    "employer": "Brown University",
    "branch": "university",
+   "title": "Research Associate",
+   "location": "Providence, RI",
+   "states": [
+    "RI"
+   ],
+   "metros": [
+    "PVD"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 16 Days Ago",
+   "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/164-Angell-Street/Research-Associate_REQ212078",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "Brown University",
+   "branch": "university",
    "title": "Senior Research Analyst, Prospect Development",
    "location": "Providence, RI",
    "states": [
@@ -441,10 +463,32 @@
    "level": "senior",
    "posted": "Posted 30+ Days Ago",
    "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/South-Street-Landing/Senior-Research-Analyst_REQ209234",
-   "desc": "",
+   "desc": "Job Description:\n\nThe Senior Research Analyst, Prospect Development, serves as a strategic partner to fundraising teams, identifying and evaluating individuals, foundations, and corporations with the capacity and inclination to support Brown University. This role conducts in-depth research and sophisticated wealth analysis to advance institutional fundraising priorities. Key responsibilities include preparing high-level briefing materials for leadership and senior administrators; evaluating business affiliations and networks to inform prospect qualification and strategy; and delivering analytical insights that guide the cultivation of principal, major, and leadership-level donors. The Senior Research Analyst interprets complex wealth indicators\u2014including equity holdings, executive compensation, and complex asset structures\u2014and translates findings into clear, actionable recommendations.\n\nThe role also conducts highly sensitive due diligence research on prospective and current donors, assessing potential reputational, financial, and legal risks. Using advanced research methodologies and AI-enabled tools, the Senior Research Analyst ensures accuracy while upholding the highest standards of confidentiality and data governance.\n\nSuccess in this role requires sound judgment, discretion, and the ability to synthesize complex financial, professional, and biographical information into concise, strategic insights\u2026",
    "pay": null,
    "count": 1,
    "first_seen": "2026-12-05"
+  },
+  {
+   "score": 2,
+   "employer": "Brown University",
+   "branch": "university",
+   "title": "Senior Research Associate",
+   "location": "Providence, RI",
+   "states": [
+    "RI"
+   ],
+   "metros": [
+    "PVD"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 24 Days Ago",
+   "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/164-Angell-Street/Senior-Research-Associate_REQ212079",
+   "desc": "",
+   "pay": null,
+   "count": 3,
+   "first_seen": "2026-12-06"
   },
   {
    "score": 2,
@@ -461,7 +505,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Lead--User-Intelligence-Research-Operations--Manager-IC-_R1006736-1",
    "desc": "Lead, User Intelligence Research Operations (Manager IC)\n\nCapital One\u2019s Experience Design (XD) organization is focused on co-creating memorable, meaningful customer and associate experiences that build our brand with humanity and drive business advantage. As the Lead for User Intelligence Research Operations, your mission is to champion XD through unified, well-managed research operations.\n\nYou will execute the Research organization\u2019s vision: shifting from discrete, episodic UX studies to structured, connected research efforts to build cumulative user intelligence. By build systems and programs that enable the delivery of high-quality, accessible research insights at scale. This role is a blend of strategic planning and hands-on execution, working autonomously to lead change initiatives and influence across various levels of the organization to empower researchers and builders to conduct studies, leverage AI agents and skills and enable human access platforms to support discovery, rapid testing, and assessment of user experiences . This is a high-level individual contributor role that requires a mastery of project leadership, technical fluency, business acumen, and the ability to design and champion systems that elevate research and enable others to conduct ethical, efficient, and scalable research.\n\nResponsibilities:\n\n- Build Cumulative User Intelligence: Plan and lead programs that empower partners to conduct research safely and effectively\u2026",
    "pay": null,
@@ -483,7 +527,7 @@
    "remote": false,
    "intl": true,
    "level": "senior",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Senior-User-Researcher_R1006584",
    "desc": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario,\n\nSenior User Researcher\n\nAbout Capital One Canada\n\nFor 30 years, we\u2019ve been on a mission to change banking for good. We challenge the traditional bank stereotype, fostering a culture where innovation thrives and bold ideas are celebrated. Leveraging the power of data and technology, we\u2019re where product professionals come to solve complex problems and shape customer experiences that have influence across industries.\n\nHere, you\u2019ll shape customer experiences and take transformative ownership of strategies that propel us into the future, creating value at a scale that directly accelerates our growth. If you\u2019re ready to redefine what\u2019s possible, to turn insights into experiences that make a real-world impact, this is where you can create what\u2019s next.\n\nAbout the Team\n\nCapital One\u2019s Experience Design (XD) team is dedicated to co-creating memorable, meaningful customer experiences that build our brand with humanity and drive business advantage. As a Senior UX Researcher, you will play a key role in our mission to change banking for good. We are looking for a collaborative teammate who can apply their craft and curiosity to make a real impact on our customers. We love to experiment, learn, and iterate\u2014we\u2019re excited about what\u2019s ahead, and we need your help to get there.\n\nAbout the Role\n\nAs part of the Join and Start pod, you will bring the Research organization\u2019s vision to life\u2026",
    "pay": {
@@ -510,7 +554,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/FLORENCE-SC/Research-Associate_JR-11062",
    "desc": "JOB SUMMARY:\n\nThis position supports vegetable pathology research through laboratory, greenhouse, and field studies focused on fungal and oomycete pathogens. Responsibilities include pathogen isolation and characterization, culture maintenance, molecular diagnostics, fungicide sensitivity testing, and investigation of pathogen biology and host\u2013pathogen interactions. The position will also support genomic and transcriptomic research, coordinate experiments, train students, analyze data, and contribute to scientific publications and grant proposals to advance vegetable disease management strategies and perform other duties as assigned.\n\nJOB DUTIES:\n\n10% - Resource and Operational Management:\nManage laboratory operations, including equipment maintenance, inventory, purchasing, and organization of supplies and biological materials. Maintain pathogen culture collections, research databases, and experimental records. Ensure proper sample storage, tracking, and laboratory safety compliance. Support resource planning, procurement, and operational readiness of research facilities.\n\n10% - Team and Relationship Management:\nTrain and mentor undergraduate and graduate students in laboratory techniques, experimental procedures, data collection, and research safety. Provide technical guidance, troubleshoot experiments, and promote research integrity. Coordinate activities with faculty, collaborators, field technicians, and research station personnel. Communicate project progress and ensure compliance with institutional safety protocols.\n\u2026",
    "pay": {
@@ -859,28 +903,6 @@
   },
   {
    "score": 2,
-   "employer": "Georgetown University",
-   "branch": "university",
-   "title": "Clinical Research Coordinator I",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Pre-Clinical-Science-Lower-Level/Clinical-Research-Coordinator-I_JR27500",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-04"
-  },
-  {
-   "score": 2,
    "employer": "Harvard University",
    "branch": "university",
    "title": "Senior Research Associate, Bloomberg Center for Cities",
@@ -916,7 +938,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Washington-DC/Research-Coordinator_JR108836-1",
    "desc": "",
    "pay": null,
@@ -940,8 +962,13 @@
    "level": "mid",
    "posted": "Posted 30+ Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/On-Call-Research-Associate_R2602075",
-   "desc": "",
-   "pay": null,
+   "desc": "At ICF Next, we change lives, strengthen communities, stretch minds, and shape history. We are devoted to finding better ways to innovate solutions for a healthier planet, addressing the opioid and drug overdose crises, unleash new energy solutions and improve the quality of life worldwide. What we do matters and that inspires us each and every day.\n\nICF Next is looking for a Research Associate to play a critical role in supporting Federal communications efforts.\n\nThis is an exciting role offering excellent opportunities and the chance to work in a dynamic, collaborative, and uniquely positioned organization on a growing and multi-faceted team.\n\nThis is an On-Call/Part-Time role with the expectation that the successful candidate will work on average 8 hours or less per month.\n\nResponsibilities\n\n- Provide program review services for client website\n- Work closely with the associate project director and review coordinator\n- Review and score programs following provided rating system as needed\n- Participate in consensus calls as necessary\n- Assists in responding to quick-turnaround requests from clients\n- Work on multiple projects, often juggling priorities and working with tight deadlines\n- Create and edit correspondence documents, reports and presentations using Excel, PowerPoint, and Word\n- Works closely with client and internal team members\n- Participates in special projects as required\n\n\u202f Qualifications: \u202f\n\n- PHD, DrPH, MD or equivalent experience required\n\nProfessional Skills:\n\n- Excellent communication skills, both written and oral\u2026",
+   "pay": {
+    "min": 38020,
+    "max": 64634,
+    "period": "year",
+    "label": "$38k - $65k"
+   },
    "count": 1,
    "first_seen": "2026-12-05"
   },
@@ -960,7 +987,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 24 Days Ago",
+   "posted": "Posted 25 Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Manager--Survey-Research-Science-and-Operations--Remote-_R2603775-1",
    "desc": "",
    "pay": null,
@@ -2179,11 +2206,11 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "2026-11-25",
-   "url": "https://jobs.rutgers.edu/postings/284814",
-   "desc": "Rutgers, The State University of New Jersey is seeking a part-time Research Associate for the School of Environmental and Biological Sciences.\n\nAmong the key duties of the position are the following:\n\n- Assists in coordinating research activities across multiple NIH-funded projects.\n- Drives unique, multi-disciplinary research expertise combining botanical extracts, natural products, and human health research using liquid chromatography and mass spectrometry, bioinformatics, and AI for investigation of target compounds involved in global chronic diseases.\n- Contributes to the implementation and refinement of experimental protocols and support project coordination efforts.\n- Provides guidance and training to student researchers while supporting laboratory operations and compliance requirements.",
+   "posted": "2026-11-20",
+   "url": "https://jobs.rutgers.edu/postings/284642",
+   "desc": "The Biomechanics of Blood Lab at the Department of Biomedical Engineering at Rutgers University (New Brunswick, NJ) is led by Dr. Valerie Tutwiler and utilizes multidisciplinary approaches to tackle fundamental questions related to understanding what causes bleeding and thrombosis in patients. Dr. Valerie Tutwiler is seeking applications from qualified individuals for a full-time Research Associate position working on NIH funded projects aimed at studying the role of severe traumatic injury on coagulation kinetics, mechanics and clot stability. The position will begin as early as January 2027 and will support ongoing research in the Tutwiler laboratory. The primary role of a successful candidate will be collaborating with clinical practitioners at the Robert Wood Johnson University Hospital to supervise blood sample collection and transport, testing samples on several engineering and clinical assays, developing testing methods to quantify large scale bulk mechanics in blood clots both plasma and whole blood.\n\nResearch Associate will assist with the management of the laboratory including but not limited to overseeing clinical collaborations, providing feedback and mentoring graduate and undergraduate students, and assisting with administrative tasks\n\nThe final salary offer may be determined by several factors, including, but not limited to, the candidate\u2019s qualifications, experience, and expertise, and further availability of department or grant funds to support the position\u2026",
    "pay": null,
-   "count": 2,
+   "count": 1,
    "first_seen": "2026-11-19"
   },
   {
@@ -2474,47 +2501,69 @@
   },
   {
    "score": 2,
-   "employer": "University of Maryland (College Park)",
+   "employer": "University of Miami",
    "branch": "university",
-   "title": "Experimental Psychologist / Human Factors Researcher",
-   "location": "College Park, MD",
+   "title": "Clinical Research Coordinator 1",
+   "location": "Miami, FL +1 more",
    "states": [
-    "MD"
+    "FL"
    ],
    "metros": [
-    "DC"
+    "MIA"
    ],
    "remote": false,
    "intl": false,
-   "level": "mid",
+   "level": "entry",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/Experimental-Psychologist---Human-Factors-Researcher_JR105014",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-1_R100084642",
    "desc": "",
    "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-04"
+   "count": 13,
+   "first_seen": "2026-12-06"
   },
   {
    "score": 2,
-   "employer": "University of Maryland (College Park)",
+   "employer": "University of Miami",
    "branch": "university",
-   "title": "Research Coordinator",
-   "location": "University of Maryland College Park",
+   "title": "Clinical Research Coordinator 1 (A)",
+   "location": "Miami, FL",
    "states": [
-    "MD"
+    "FL"
    ],
    "metros": [
-    "DC"
+    "MIA"
    ],
    "remote": false,
    "intl": false,
-   "level": "mid",
+   "level": "entry",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/Research-Coordinator_JR105001",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-1--A-_R100089779",
+   "desc": "",
+   "pay": null,
+   "count": 2,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 1 (Full Time) -  Bascom Palmer Eye Institute Miami, FL",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 6 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-1--Full-Time-----Bascom-Palmer-Eye-Institute-Miami--FL_R100103568",
    "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-06"
   },
   {
    "score": 2,
@@ -2542,8 +2591,52 @@
    "score": 2,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "ECHO Research Associate 2",
-   "location": "Coral Gables, FL",
+   "title": "Clinical Research Coordinator 1 - Cancer Survivorship, Lifestyle & Behavioral Research",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-1---Cancer-Survivorship--Lifestyle---Behavioral-Research_R100100826",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 2",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 30 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-2_R100092030",
+   "desc": "",
+   "pay": null,
+   "count": 17,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 2 (A)",
+   "location": "Miami, FL",
    "states": [
     "FL"
    ],
@@ -2554,11 +2647,165 @@
    "intl": false,
    "level": "mid",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/ECHO-Research-Associate-2_R100096493",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-3--A-_R100096784",
+   "desc": "",
+   "pay": null,
+   "count": 2,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 2 (Genitourinary -GU)",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-2--Genitourinary--GU-_R100102334",
    "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 2 (HYBRID)",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 3 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-2--HYBRID-_R100103458",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 2 - Sole Mia",
+   "location": "Coral Springs, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "USOTHER"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 2 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Springs-FL/Clinical-Research-Coordinator-2---Sole-Mia_R100102916",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 3",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 21 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-3_R100084172-1",
+   "desc": "",
+   "pay": null,
+   "count": 6,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Coordinator 3 (A) Full Time Bascom Palmer Eye Institute Miami, FL",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 5 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-3--A--Full-Time-Bascom-Palmer-Eye-Institute-Miami--FL_R100101159",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Clinical Research Participant Specialist",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 18 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Participant-Specialist_R100100547",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Lead Research Analyst",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 30 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Lead-Research-Analyst_R100102381",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
   },
   {
    "score": 2,
@@ -2586,52 +2833,8 @@
    "score": 2,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "Research Associate 1",
+   "title": "Research Analyst, Gender, Research Data and Policy",
    "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1_R100098768",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 2,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Associate 1, SOM (A)",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 29 Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1--SOM--A-_R100101439",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 2,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Associate 2 - ECHO",
-   "location": "Coral Gables, FL",
    "states": [
     "FL"
    ],
@@ -2641,12 +2844,12 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Research-Associate-1_R100093233",
+   "posted": "Posted 12 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Analyst--Gender--Research-Data-and-Policy_R100102112",
    "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-06"
   },
   {
    "score": 2,
@@ -2663,52 +2866,8 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 18 Days Ago",
+   "posted": "Posted 19 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Research-Coordinator---SONHS_R100102487-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 2,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Sr. Research Associate 1, SOM",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Sr-Research-Associate-1--SOM_R100101341",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 2,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Sr. Research Associate 3",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 10 Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Sr-Research-Associate-3_R100103438",
    "desc": "",
    "pay": null,
    "count": 1,
@@ -2729,7 +2888,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Med-Sch-Richards-Building/Clinical-Research-Coordinator_JR00130310-1",
    "desc": "",
    "pay": null,
@@ -2751,9 +2910,9 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/3535-Market/Clinical-Research-Coordinator-A_JR00130914-1",
-   "desc": "",
+   "desc": "University Overview\n\nThe University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, and innovation. This historic, Ivy League school consistently ranks among the top 10 universities in the annual U.S. News & World Report survey. Penn has 12 highly-regarded schools that provide opportunities for undergraduate, graduate and continuing education, all influenced by Penn\u2019s distinctive interdisciplinary approach to scholarship and learning. As an employer Penn has been ranked nationally on many occasions with the most recent award from Forbes who named Penn one of America\u2019s Best Large Employers in 2023.\n\nPenn offers a unique working environment within the city of Philadelphia. The University is situated on a beautiful urban campus, with easy access to a range of educational, cultural, and recreational activities. With its historical significance and landmarks, lively cultural offerings, and wide variety of atmospheres, Philadelphia is the perfect place to call home for work and play.\n\nThe University offers a competitive benefits package that includes excellent healthcare and tuition benefits for employees and their families, generous retirement benefits, a wide variety of professional development opportunities, supportive work and family benefits, a wealth of health and wellness programs and resources, and much more.\n\nPosted Job Title\n\nClinical Research Coordinator A\n\nJob Profile Title\n\nClinical Research Coordinator A\n\nJob Description Summary\n\u2026",
    "pay": null,
    "count": 4,
    "first_seen": "2026-12-04"
@@ -2773,7 +2932,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP/Clinical-Research-Coordinator-A-B_JR00124575-1",
    "desc": "",
    "pay": null,
@@ -2795,7 +2954,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/AnatomyChemistry-Building/Clinical-Research-Coordinator-A-B-C_JR00130832-2",
    "desc": "",
    "pay": null,
@@ -2817,7 +2976,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 19 Days Ago",
+   "posted": "Posted 20 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/3600-Civic-Center-Boulevard---4th-Floor/Clinical-Research-Coordinator-B---Division-of-Epidemiology_JR00130252-1",
    "desc": "",
    "pay": null,
@@ -2839,7 +2998,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Perelman-Center-for-Adv-Medicine/Clinical-Research-Coordinator-B-C_JR00119069-1",
    "desc": "",
    "pay": null,
@@ -2861,7 +3020,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP/Clinical-Research-Coordinator-C_JR00130306-1",
    "desc": "",
    "pay": null,
@@ -2883,34 +3042,12 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/PM-Rittenhouse-PMR/Hybrid--Clinical-Research-Coordinator-A-B--Department-of-Rehabilitation-Medicine-_JR00128853-1",
    "desc": "",
    "pay": null,
    "count": 1,
    "first_seen": "2026-12-04"
-  },
-  {
-   "score": 2,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Research Analyst, Wharton Leadership Pillar",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Dinan-Hall/Research-Analyst--Wharton-Leadership-Pillar_JR00125317-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
   },
   {
    "score": 2,
@@ -2927,7 +3064,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/3600-Civic-Center-Boulevard---5th-Floor/Research-Coordinator_JR00130348-1",
    "desc": "",
    "pay": null,
@@ -2949,7 +3086,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Meyerson-Hall/Workday-Research-Coordinator---Weitzman-School-of-Design_JR00130687",
    "desc": "",
    "pay": null,
@@ -3313,7 +3450,7 @@
    "level": "senior",
    "posted": "2026-11-05",
    "url": "https://www.amazon.jobs/en/jobs/10598056/product-manager-iii-asp-insights",
-   "desc": "Application deadline: Dec 5, 2026\n\nAWS is seeking a Senior Product Manager to define and drive the product strategy for the Partner analytics portfolio within AWS Specialist & Partner (ASP). This team builds the data products, reporting systems, and analytics experiences that help AWS's partner organization operate \u2014 from goal-setting and planning through execution tracking and business reviews. The work sits at the intersection of product management, data strategy, and partner operations, in an environment where AI-powered automation is increasingly how the team delivers value rather than a future-state aspiration.\n\nThe Senior PM owns the end-to-end product lifecycle for the team's analytics portfolio: defining what gets built, sequencing the roadmap, and partnering across field teams, programs, finance, and GTM to ship products that make partner-facing roles more effective. This means translating ambiguous operational problems into well-scoped products \u2014 dashboards, planning tools, self-service analytics, automated reporting \u2014 and increasingly, AI-assisted experiences that surface insights at the point of decision. The right candidate brings strong product management fundamentals, comfort navigating a complex stakeholder landscape, and the judgment to distinguish between problems that need a product and problems that need a process.\n\nKey job responsibilities\n1. Owns the product strategy, roadmap, and requirements for the partner analytics portfolio \u2014 reporting, data products, planning tools, and AI-powered analytics that serve partner-facing field roles across ASP\u2026",
+   "desc": "Application deadline: Dec 10, 2026\n\nAWS is seeking a Senior Product Manager to define and drive the product strategy for the Partner analytics portfolio within AWS Specialist & Partner (ASP). This team builds the data products, reporting systems, and analytics experiences that help AWS's partner organization operate \u2014 from goal-setting and planning through execution tracking and business reviews. The work sits at the intersection of product management, data strategy, and partner operations, in an environment where AI-powered automation is increasingly how the team delivers value rather than a future-state aspiration.\n\nThe Senior PM owns the end-to-end product lifecycle for the team's analytics portfolio: defining what gets built, sequencing the roadmap, and partnering across field teams, programs, finance, and GTM to ship products that make partner-facing roles more effective. This means translating ambiguous operational problems into well-scoped products \u2014 dashboards, planning tools, self-service analytics, automated reporting \u2014 and increasingly, AI-assisted experiences that surface insights at the point of decision. The right candidate brings strong product management fundamentals, comfort navigating a complex stakeholder landscape, and the judgment to distinguish between problems that need a product and problems that need a process.\n\nKey job responsibilities\n1. Owns the product strategy, roadmap, and requirements for the partner analytics portfolio \u2014 reporting, data products, planning tools, and AI-powered analytics that serve partner-facing field roles across ASP\u2026",
    "pay": null,
    "count": 1,
    "first_seen": "2026-11-06"
@@ -3812,31 +3949,9 @@
   },
   {
    "score": 1,
-   "employer": "Brandeis University",
-   "branch": "university",
-   "title": "Temporary Research Assistant",
-   "location": "Waltham, MA",
-   "states": [
-    "MA"
-   ],
-   "metros": [
-    "BOS"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://brandeis.wd5.myworkdayjobs.com/Jobs/job/Brandeis---Waltham-Campus/Temporary-Research-Assistant_R0013261-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
    "employer": "Brown University",
    "branch": "university",
-   "title": "Research Assistant",
+   "title": "Bilingual Research Assistant",
    "location": "Providence, RI",
    "states": [
     "RI"
@@ -3847,11 +3962,35 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 12 Days Ago",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/121-South-Main-Street/Bilingual-Research-Assistant_REQ211624",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 1,
+   "employer": "Brown University",
+   "branch": "university",
+   "title": "Research Assistant",
+   "location": "Providence, RI +1 more",
+   "states": [
+    "RI",
+    "MA"
+   ],
+   "metros": [
+    "PVD",
+    "USOTHER"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 13 Days Ago",
    "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/Sidney-E-Frank-Hall-for-Life-Sciences/Research-Assistant_REQ212100",
    "desc": "",
    "pay": null,
-   "count": 2,
+   "count": 4,
    "first_seen": "2026-12-05"
   },
   {
@@ -3869,7 +4008,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 29 Days Ago",
+   "posted": "Posted 30 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Applied-Researcher-5--AI-Foundations--Evaluation-and-Agentic-Workflows-_R1005410-1",
    "desc": "Applied Researcher 5 (AI Foundations: Evaluation and Agentic Workflows)\n\nAt Capital One, we are creating trustworthy and reliable AI systems, changing banking for good. For years, Capital One has been leading the industry in using machine learning to create real-time, intelligent, automated customer experiences. From informing customers about unusual charges to answering their questions in real time, our applications of AI & ML are bringing humanity and simplicity to banking. We are committed to building world-class applied science and engineering teams and continue our industry leading capabilities with breakthrough product experiences and scalable, high-performance AI infrastructure. At Capital One, you will help bring the transformative power of emerging AI capabilities to reimagine how we serve our customers and businesses who have come to love the products and services we build.\n\nTeam Description:\n\nThe AI Foundations team is at the center of bringing our vision for AI at Capital One to life. Our work touches every aspect of the research life cycle, from partnering with Academia to building production systems. We work with product, technology and business leaders to apply the state of the art in AI to our business.\n\nWhat You\u2019ll Do:\n\n- Partner with a cross-functional team of data scientists, software engineers, machine learning engineers and product managers to deliver AI-powered products that change how customers interact with their money.\u2026",
    "pay": null,
@@ -3891,7 +4030,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate-Project-Manager--Regulatory-Affairs_R1004762-2",
    "desc": "Associate Project Manager, Regulatory Affairs\n\nCapital One, a Fortune 100 company and one of the nation's top 10 banks, offers a broad spectrum of financial products and services to consumers, small businesses and commercial clients. Our goal is to create one of the nation's great banks, and we have the necessary ingredients: a strong balance sheet, resilient businesses, a massive customer franchise, strong analytical capabilities, and great people. We nurture a work environment where people with a variety of thoughts, ideas and backgrounds, guided by our shared values, come together to make Capital One a great company - and a great place to work.\n\nCapital One\u2019s Regulatory Affairs team manages all interactions with domestic federal banking regulators and global financial authorities, overseeing supervisory activities such as onsite examinations while actively driving external policy advocacy. Operating within the Global Enterprise Affairs function, the team serves as a strategic advisor to senior leadership on emerging regulatory trends and champions risk management and compliance thought leadership.\n\nWe are seeking a project manager associate to play a pivotal role in ensuring Capital One meets its commitments to regulators in a timely manner. In this role, you will partner with our Regulatory Affairs liaisons to support regulatory execution by managing engagement processes and coordinating cross-functional teams to ensure examinations and ad hoc requests are completed on time.\n\nAn ideal candidate possesses the following:\n\u2026",
    "pay": null,
@@ -3935,7 +4074,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Manager--Marketing---Best-Customer---Field-Assessment--COBT_R248415-1",
    "desc": "Business Manager, Insights & Strategic Projects | Capital One Business Travel\n\nAt Capital One, we\u2019re building a leading information-based technology company. Still founder-led, Capital One is on a journey to help our customers succeed by bringing ingenuity, simplicity, and humanity to banking. We measure our efforts by the success our customers enjoy and the advocacy they exhibit. WE are succeeding because they are succeeding.\n\nGuided by our shared values, we thrive in an environment where collaboration and openness are valued. We believe that innovation is powered by perspective and that teamwork and respect for each other lead to superior results. We elevate each other and obsess about doing the right thing. Our associates serve with humility and a deep respect for their responsibility in helping our customers achieve their goals and realize their dreams. Together, we can change banking for good.\n\nThe role\n\nCapital One Business Travel (COBT), the booking travel platform for Small/Medium Enterprises, as part of the Premium Products and Experiences (PPX) team, is one of the fastest-growing parts of the business. The platform continues to see exponential growth and has an ambition to maintain strong topline growth momentum over the next few years. The Strategy and Growth team within Capital One Business Travel is focused on driving multifaceted strategies to drive cardmember engagement and spend growth on the platform through various marketing initiatives to existing and prospective users\u2026",
    "pay": null,
@@ -3957,7 +4096,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted Today",
+   "posted": "Posted Yesterday",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Business-Analyst---Third-Party-Risk-Management--TPRM-_R249927-1",
    "desc": "Senior Business Analyst - Insights & Analytics (TPRM)\n\nAbout the Role:\n\nCapital One is seeking a highly motivated, strategic and analytically adept Senior Business Analyst to join our Third Party Risk Management (TPRM) team. Sitting within the Operational Risk Management (ORM) second line of defense, our team provides value-add, independent stewardship of Capital One\u2019s Third Party Risk Management (TPRM) Program.\n\nAs a self-starter who thrives on autonomy, you will balance day-to-day business-as-usual (BAU) responsibilities with high-impact, long-term strategic initiatives. You are someone who excels at solving problems, collaborating with cross-functional stakeholders, and translating data into actionable risk insights.\n\nKey Responsibilities:\n\nData Management & Reporting\n\n- Data Leverage: Build and maintain sophisticated reports using platforms like Snowflake, Databricks, QuickSight,Google Sheets, and Microsoft Excel.\n\n- Technical Execution: Utilize SQL, advanced formulas, and data manipulation techniques to extract and analyze risk data.\n\n- Insight Generation: Analyze data sets to proactively identify emerging risks, trends, and gaps, translating data into meaningful business intelligence.\n\nCollaboration & Stakeholder Influence\n\n- Cross-Functional Synergy: Foster seamless, integrated risk experiences by bridging gaps between various internal risk teams and business partners.\n\n- Project Coordination: Manage simultaneous projects, leveraging and influencing stakeholders across the enterprise to drive risk informed decisions.\n\u2026",
    "pay": null,
@@ -4072,7 +4211,7 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Research-Specialist-I---Department-of-Biological-Sciences_JR-11169",
    "desc": "JOB SUMMARY:\n\nSupport daily field and laboratory activities in a plant ecology lab. Perform work in the Clemson University Forest, including plant husbandry and experimental monitoring. Assists students taking measurements in the field and laboratory. Other duties as assigned.\n\nJOB DUTIES:\n\n5% - Data entry and reporting of field and lab tasks to the PI and graduate students.\n\n20% - Assist with laboratory and greenhouse activities. These include biomass drying and weighing, grinding and storage of plant material, and minor microscopy tasks. Will also involve assistance with lab organization and cleanliness.\n\n75% - Perform field research tasks. These include building small greenhouse structures, maintaining water lines, mowing and weeding, plant husbandry, deployment and download of field sensors, soil sampling, use of plant measurement equipment. Also includes organization and maintenance of research garden equipment.\n\nJOB CODE:\n\nED55\n\nEMPLOYEE TYPE:\n\nTemporary Grant (TGP) Staff\n\nMinimum Requirements:\n\nA high school diploma and work experience in a clinical or research setting.\n\nPreferred Requirements:\n\nLight carpentry and experience with power tools\n\nRESPONSIBILITIES:\n\nJOB KNOWLEDGE\n\nFundamental working knowledge of concepts, practices and procedures and ability to apply in varied situations.\n\nSUPERVISORY RESPONSIBILITIES\n\nNot responsible for supervising employees.\n\nBUDGETARY RESPONSIBILITIES\n\nNo fiscal responsibility for the department's budget.\n\nPHYSICAL REQUIREMENTS:\n\nStand for Prolonged Period: 50%\nWalk or move about: 50%\u2026",
    "pay": null,
@@ -4094,7 +4233,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 25 Days Ago",
+   "posted": "Posted 26 Days Ago",
    "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/ANDERSON-SC/Research-Specialist-II_JR-10944",
    "desc": "JOB SUMMARY:\n\nResearch Specialist reports to the Director of Electron Microscopy (EM) Facility to develop and carry out user services based on Scanning Electron Microscopy (SEM) and Transmission Electron Microscopy (TEM). Major responsibilities involve working daily with internal and private industry users/researchers involving EM facility capabilities. The Research Specialist is also responsible for helping in maintaining facility capabilities to keep them ready for all users. Research Specialist regularly provides training to faculty, students and industry researchers working on EM facility electron microscopes. Other specific duties as assigned.\n\nJOB DUTIES:\n\n35% - Essential - Operation and Analysis Involving Focused Ion Beam (FIB) :\nContributes to the operations of Focused Ion Beam FIB and Scanning Electron Microscopy SEM daily. Actively works with Clemson University faculty and students to assist and train them on these capabilities. Works with regional and national outside industry user members to facilitate their projects.\n\n25% - Essential - Operation and Analysis Involving Transmission Electron Microscopes (TEMs):\nRegularly contributes to the operations of the Electron Microscopy EM facility TEMs. Actively works with Clemson University faculty and students to assist and train them on these capabilities. Assists with maintenance and up keep of state of the art TEM microscopes. Instructs faculty and students on the operation of facility TEMs. Regularly works with outside industry members involving facility TEM capabilities.\n\u2026",
    "pay": {
@@ -4560,30 +4699,8 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "url": "https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/2115-Wisconsin-Ave-6th-Floor/Research-Assistant--Thrive-Center-for-Children-and-Families_JR26957",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-04"
-  },
-  {
-   "score": 1,
-   "employer": "Georgetown University",
-   "branch": "university",
-   "title": "Senior Research Assistant",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Medical-Center/Senior-Research-Assistant_JR27811-1",
    "desc": "",
    "pay": null,
    "count": 1,
@@ -4676,11 +4793,33 @@
    "intl": false,
    "level": "entry",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Downing-Hall-College-of-Engineering/Research-Assistant_JR107653-1",
+   "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Seeley-G-Mudd-Building-College-of-Medicine/Research-Assistant_JR108102",
    "desc": "",
    "pay": null,
    "count": 1,
    "first_seen": "2026-12-04"
+  },
+  {
+   "score": 1,
+   "employer": "Howard University",
+   "branch": "university",
+   "title": "Research Assistant/ Recovery Guide",
+   "location": "Washington, DC",
+   "states": [
+    "DC"
+   ],
+   "metros": [
+    "DC"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 18 Days Ago",
+   "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Seeley-G-Mudd-Building-College-of-Medicine/Research-Assistant--Recovery-Guide_JR108820",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
   },
   {
    "score": 1,
@@ -4719,7 +4858,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 30 Days Ago",
+   "posted": "Posted 30+ Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Rockville-MD/Global-Survey-Manager_R2603758",
    "desc": "ICF is seeking a motivated Survey Manager to provide technical leadership and coordination to national implementing agencies conducting population-based surveys through The Demographic and Health Surveys (DHS) Program; and to inform and support technology-enabled innovations that improve the efficiency of the overall survey process.\n\nSurvey Managers typically lead one active survey at a time. The Survey Manager is ICF\u2019s main day-to-day counterpart to the national implementing agency, usually a statistics office or ministry, and supports country ownership of the survey from design through dissemination. Survey Managers coordinate a cross-functional team of sampling, data processing, biomarker, GIS, and communications specialists. The Survey Manager works within a portfolio of surveys overseen by a Survey Portfolio Manager, who provides mentoring, budget and forecast information, and backup support.\n\nSpecific programmatic and technical tasks include:\n\n- Working with host country implementing organizations and other survey stakeholders to support implementation of surveys and activities to meet data needs within budget and time constraints.\n- Providing technical assistance to countries in various stages of the survey process, e.g., questionnaire adaptation, field staff training, fieldwork monitoring, adaptation of analysis plans, reviewing data tables for accuracy, report writing, and dissemination of the survey findings.\u2026",
    "pay": {
@@ -4746,7 +4885,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957",
    "desc": "",
    "pay": null,
@@ -4768,7 +4907,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863",
    "desc": "",
    "pay": null,
@@ -4790,7 +4929,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 3 Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Tribal-Health-Evaluation-Technical-Assistance-Lead_R2604000",
    "desc": "",
    "pay": null,
@@ -5937,6 +6076,28 @@
   },
   {
    "score": 1,
+   "employer": "Kantar",
+   "branch": "applied-research",
+   "title": "Senior Quantitative Researcher - Mumbai",
+   "location": "Mumbai, The ORB Building",
+   "states": [
+    "INTL"
+   ],
+   "metros": [
+    "INTL"
+   ],
+   "remote": false,
+   "intl": true,
+   "level": "senior",
+   "posted": "Posted 3 Days Ago",
+   "url": "https://kantar.wd3.myworkdayjobs.com/KANTAR/job/Mumbai-The-ORB-Building/Senior-Quantitative-Researcher---Mumbai_R102616",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "score": 1,
    "employer": "Khan Academy",
    "branch": "uxr",
    "title": "Senior Efficacy Research and Psychometrics Analyst, Khan Kids (24 months fixed-term)",
@@ -6665,13 +6826,13 @@
    "location": "Provo, Utah, United States +2 more",
    "states": [
     "UT",
-    "IL",
-    "WA"
+    "WA",
+    "IL"
    ],
    "metros": [
     "USOTHER",
-    "CHI",
-    "SEA"
+    "SEA",
+    "CHI"
    ],
    "remote": false,
    "intl": false,
@@ -6680,10 +6841,10 @@
    "url": "https://www.qualtrics.com/careers/us/en/job/8404680?gh_jid=8404680",
    "desc": "At Qualtrics, we create software the world\u2019s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform\u2014we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for convention\u2014but most of all it requires close-knit, high-functioning teams with an unwavering dedication to serving our customers.\n\nWhen you join one of our teams, you\u2019ll be part of a nimble group that\u2019s empowered to set aggressive goals and move fast to achieve them. Strategic risks are encouraged and complex problems are solved together, by passing the mic and iterating until the best solution comes to light.\n\nYou won\u2019t have to look to find growth opportunities\u2014ready or not, they\u2019ll find you. From retail to government to healthcare, we\u2019re on a mission to bring humanity, connection, and empathy back to business. Join over 5,000 people across the globe who think that\u2019s work worth doing.\n\nPrincipal Research Manager\n\nWhy We Have This Role\n\nThe Research Manager plays an important role in helping Qualtrics customers realize measurable value from their research programs through strong research delivery, client partnership, and account support. In this role, you will independently manage small to mid-size customer relationships, one-off research programs, and moderately complex projects while also supporting senior Research Managers on larger or more strategic accounts\u2026",
    "pay": {
-    "min": 73500,
-    "max": 89000,
+    "min": 79500,
+    "max": 96500,
     "period": "year",
-    "label": "$74k - $89k"
+    "label": "$80k - $96k"
    },
    "count": 3,
    "first_seen": "2026-11-20"
@@ -6715,28 +6876,28 @@
    "employer": "Qualtrics",
    "branch": "research-tooling",
    "title": "Senior Analyst, Research Manager ",
-   "location": "Chicago, Illinois, United States +2 more",
+   "location": "Seattle, Washington,  United States +2 more",
    "states": [
-    "IL",
     "WA",
-    "UT"
+    "UT",
+    "IL"
    ],
    "metros": [
-    "CHI",
     "SEA",
-    "USOTHER"
+    "USOTHER",
+    "CHI"
    ],
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "2026-11-19T22:03:34-05:00",
-   "url": "https://www.qualtrics.com/careers/us/en/job/8404796?gh_jid=8404796",
+   "posted": "2026-11-19T21:58:02-05:00",
+   "url": "https://www.qualtrics.com/careers/us/en/job/8401084?gh_jid=8401084",
    "desc": "At Qualtrics, we create software the world\u2019s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform\u2014we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for convention\u2014but most of all it requires close-knit, high-functioning teams with an unwavering dedication to serving our customers.\n\nWhen you join one of our teams, you\u2019ll be part of a nimble group that\u2019s empowered to set aggressive goals and move fast to achieve them. Strategic risks are encouraged and complex problems are solved together, by passing the mic and iterating until the best solution comes to light. You won\u2019t have to look to find growth opportunities\u2014ready or not, they\u2019ll find you. From retail to government to healthcare, we\u2019re on a mission to bring humanity, connection, and empathy back to business. Join over 5,000 people across the globe who think that\u2019s work worth doing.\n\nPrincipal Research Manager\n\nWhy We Have This Role\n\nThe Research Manager plays a senior role in helping Qualtrics customers realize measurable business value from their research programs. In this role, you will own the successful delivery, retention, and growth support of a portfolio of larger or more complex research accounts by translating client business objectives into rigorous research designs, high-quality data collection, and actionable insights\u2026",
    "pay": {
-    "min": 98000,
-    "max": 119000,
+    "min": 106000,
+    "max": 128500,
     "period": "year",
-    "label": "$98k - $119k"
+    "label": "$106k - $128k"
    },
    "count": 3,
    "first_seen": "2026-11-20"
@@ -7063,28 +7224,6 @@
    "score": 1,
    "employer": "UNC Chapel Hill",
    "branch": "university",
-   "title": "Research Manager",
-   "location": "Chapel Hill, NC",
-   "states": [
-    "NC"
-   ],
-   "metros": [
-    "RDU"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "2026-12-02",
-   "url": "https://unc.peopleadmin.com/postings/329575",
-   "desc": "This position may be eligible for a hybrid work arrangement that may include a partially remote work location, consistent with System Office policy. UNC Chapel Hill employees are generally required to reside within a reasonable commuting distance of their assigned duty station.\n\nThis Research Manager will lead analysis and manuscript preparation using data for the DELISH randomized trial to assess the impact of medication on participant weight change. The purpose of this position is to be the lead in conducting the analysis and preparing a manuscript for publication. Analysis will include modelling and sensitivity analysis.\n\nThe Research Manager will be responsible for planning, coordinating, and conducting complex research activities in support of ongoing research as part of the DELISH (Delicious Eating for Life in Southern Homes) randomized trial. This study compared a Mediterranean-style weight loss intervention to a control intervention (WeightWatchers) with follow-up at 4, 12, and 24 months. Though field work for this trial was completed in 2025, analysis to address important research questions continues. Working closely with the Principal Investigator and other research staff, the incumbent will develop and implement research plans, evaluate and adapt analytical approaches, and provide technical expertise throughout all phases of the research process\u2026",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-03"
-  },
-  {
-   "score": 1,
-   "employer": "UNC Chapel Hill",
-   "branch": "university",
    "title": "Research Specialist",
    "location": "Chapel Hill, NC",
    "states": [
@@ -7215,135 +7354,25 @@
   },
   {
    "score": 1,
-   "employer": "University of Maryland (College Park)",
+   "employer": "University of Miami",
    "branch": "university",
-   "title": "Quantitative Methods Research Scientist",
-   "location": "University of Maryland College Park",
+   "title": "Sylvester Comprehensive Cancer Center Clinical Research Services (CRS)",
+   "location": "Miami, FL",
    "states": [
-    "MD"
+    "FL"
    ],
    "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/University-of-Maryland-College-Park/Quantitative-Methods-Research-Scientist_JR105015",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Maryland (College Park)",
-   "branch": "university",
-   "title": "Test and Evaluation (T&E) Research Professional",
-   "location": "College Park, MD",
-   "states": [
-    "MD"
-   ],
-   "metros": [
-    "DC"
+    "MIA"
    ],
    "remote": false,
    "intl": false,
    "level": "",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umd.wd1.myworkdayjobs.com/UMCP/job/Test-and-Evaluation--T-E--Research-Professional_JR104947",
+   "posted": "Posted 3 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Regulatory-Openings-SCCC_R100062688",
    "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Core Facility Research Specialist 2 - Research Lab",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Core-Facility-Research-Specialist-2---Research-Lab_R100097234",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Core Facility Research Specialist 3",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 23 Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Core-Facility-Research-Specialist-3_R100103042",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Core Facility Research Specialist 3 (Cancer Modeling)",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 16 Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Core-Facility-Research-Specialist-3--Cancer-Modeling-_R100098016",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Assistant \u2013 Hispanic LGB Youth & Families",
-   "location": "Coral Gables, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Research-Assistant---Hispanic-LGB-Youth---Families_R100091396",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-06"
   },
   {
    "score": 1,
@@ -7360,8 +7389,8 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 2 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP---Silverstein---Floor-2/Clinical-Research-Project-Manager-A_JR00130942",
+   "posted": "Posted 12 Days Ago",
+   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Med-Sch-Richards-Building---3rd-Floor/Clinical-Research-Project-Manager-A_JR00130463-1",
    "desc": "",
    "pay": null,
    "count": 2,
@@ -7382,30 +7411,8 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 11 Days Ago",
+   "posted": "Posted 12 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Perelman-Center-FL11/Clinical-Research-Project-Manager-B-C_JR00129959",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Clinical Research Project Manager C",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 15 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/3600-Civic-Center-Boulevard---8th-Floor/Clinical-Research-Project-Manager-C_JR00130466-1",
    "desc": "",
    "pay": null,
    "count": 1,
@@ -7426,30 +7433,8 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP/Clinical-Research-Quality-Specialist-C_JR00130355-2",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Clinical Research Regulatory Specialist C",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 15 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP/Clinical-Research-Regulatory-Specialist-C_JR00130317-2",
    "desc": "",
    "pay": null,
    "count": 1,
@@ -7470,52 +7455,8 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/PM-Rittenhouse-PMR/Hybrid-Clinical-Research-Project-Manager-A-B_JR00128918",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Pre-Doctoral Research Specialist",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Dinan-Hall---3rd-Floor/Pre-Doctoral-Research-Specialist_JR00128503-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Pre-Doctoral Research Specialist (Real Estate Center)",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Dinan-Hall---4th-Floor/Pre-Doctoral-Research-Specialist--Real-Estate-Center-_JR00124462-1",
    "desc": "",
    "pay": null,
    "count": 1,
@@ -7536,7 +7477,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 11 Days Ago",
+   "posted": "Posted 12 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Smilow-Center-for-Translational/Research-Manager-D---Rodent-Metabolic-Phenotyping-Core_JR00130377-1",
    "desc": "",
    "pay": null,
@@ -7558,56 +7499,17 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 18 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Smilow-Center-for-Translational/Research-Specialist-A_JR00125290-1",
-   "desc": "",
-   "pay": null,
-   "count": 2,
+   "posted": "Posted 3 Days Ago",
+   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Levy-Ctr-for-Oral-Health-Rsrch/Research-Specialist-A_JR00124670",
+   "desc": "University Overview\n\nThe University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, and innovation. This historic, Ivy League school consistently ranks among the top 10 universities in the annual U.S. News & World Report survey. Penn has 12 highly-regarded schools that provide opportunities for undergraduate, graduate and continuing education, all influenced by Penn\u2019s distinctive interdisciplinary approach to scholarship and learning. As an employer Penn has been ranked nationally on many occasions with the most recent award from Forbes who named Penn one of America\u2019s Best Large Employers in 2023.\n\nPenn offers a unique working environment within the city of Philadelphia. The University is situated on a beautiful urban campus, with easy access to a range of educational, cultural, and recreational activities. With its historical significance and landmarks, lively cultural offerings, and wide variety of atmospheres, Philadelphia is the perfect place to call home for work and play.\n\nThe University offers a competitive benefits package that includes excellent healthcare and tuition benefits for employees and their families, generous retirement benefits, a wide variety of professional development opportunities, supportive work and family benefits, a wealth of health and wellness programs and resources, and much more.\n\nPosted Job Title\n\nResearch Specialist A\n\nJob Profile Title\n\nResearch Specialist A\n\nJob Description Summary\n\u2026",
+   "pay": {
+    "min": 45278,
+    "max": 60000,
+    "period": "year",
+    "label": "$45k - $60k"
+   },
+   "count": 1,
    "first_seen": "2026-12-04"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Research Specialist A/B",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 16 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP/Research-Specialist-A-B_JR00123163-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Research Specialist B (Department of Neurosurgery)",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 18 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Stemmler-Hall-Neurosurgery/Research-Specialist-B--Department-of-Neurosurgery-_JR00103526-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-05"
   },
   {
    "score": 1,
@@ -7624,7 +7526,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 4 Days Ago",
+   "posted": "Posted 5 Days Ago",
    "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Smilow-Center-for-Translational/Research-Specialist-C_JR00130312-1",
    "desc": "University Overview\n\nThe University of Pennsylvania, the largest private employer in Philadelphia, is a world-renowned leader in education, research, and innovation. This historic, Ivy League school consistently ranks among the top 10 universities in the annual U.S. News & World Report survey. Penn has 12 highly-regarded schools that provide opportunities for undergraduate, graduate and continuing education, all influenced by Penn\u2019s distinctive interdisciplinary approach to scholarship and learning. As an employer Penn has been ranked nationally on many occasions with the most recent award from Forbes who named Penn one of America\u2019s Best Large Employers in 2023.\n\nPenn offers a unique working environment within the city of Philadelphia. The University is situated on a beautiful urban campus, with easy access to a range of educational, cultural, and recreational activities. With its historical significance and landmarks, lively cultural offerings, and wide variety of atmospheres, Philadelphia is the perfect place to call home for work and play.\n\nThe University offers a competitive benefits package that includes excellent healthcare and tuition benefits for employees and their families, generous retirement benefits, a wide variety of professional development opportunities, supportive work and family benefits, a wealth of health and wellness programs and resources, and much more.\n\nPosted Job Title\n\nResearch Specialist C\n\nJob Profile Title\n\nResearch Specialist C\n\nJob Description Summary\n\nPerfom RIA and ELISA assays on submitted samples\u2026",
    "pay": {
@@ -7633,28 +7535,6 @@
     "period": "year",
     "label": "$59k - $68k"
    },
-   "count": 1,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "score": 1,
-   "employer": "University of Pennsylvania",
-   "branch": "university",
-   "title": "Research Specialist C or D",
-   "location": "Philadelphia, PA",
-   "states": [
-    "PA"
-   ],
-   "metros": [
-    "PHL"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Biomedical-Research-Building-2/Research-Specialist-C-or-D_JR00129626-1",
-   "desc": "",
-   "pay": null,
    "count": 1,
    "first_seen": "2026-12-05"
   },
@@ -7783,7 +7663,7 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 5 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1",
    "desc": "About Urban Institute:\n\nThe Urban Institute is a research-to-impact institution founded on one simple idea: To improve lives and strengthen communities, we need practices and policies that work. From advancing well-being to fostering shared prosperity, leaders across sectors are working every day to create brighter futures for all people and communities. For more than 50 years, Urban has delivered evidence and solutions that drive meaningful change, and this remains our charge today.\n\nOur Mission\n\nTo drive impact by equipping changemakers with evidence and solutions.\n\nOur Values\n\nCollaboration, Fairness Inclusivity, Independence, and Integrity\n\nFor more information on the Urban Institute, please visit https://www.urban.org .\n\nThe Opportunity:\n\nThe Family and Financial Well-Being Division seeks a research assistant (Step 1/ Research track) with a strong interest in consumer finance and financial services to join the Financial Well-Being practice area. The research assistant will primarily support quantitative research projects that contribute to policymakers\u2019 understanding of critical issues shaping people\u2019s financial well-being including affordability, wealth and equality, credit access, and emerging financial technologies. Past research projects have focused on topics such as wealth inequality , debt , and financial health and wealth . New projects may focus on sports betting, prediction markets, child savings accounts, retirement savings, financial advice, and the role of AI in financial services\u2026",
    "pay": null,
@@ -7805,7 +7685,7 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 19 Days Ago",
+   "posted": "Posted 20 Days Ago",
    "url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655",
    "desc": "About Urban Institute:\n\nThe Urban Institute is a research-to-impact institution founded on one simple idea: To improve lives and strengthen communities, we need practices and policies that work. From advancing well-being to fostering shared prosperity, leaders across sectors are working every day to create brighter futures for all people and communities. For more than 50 years, Urban has delivered evidence and solutions that drive meaningful change, and this remains our charge today.\n\nOur Mission\n\nTo drive impact by equipping changemakers with evidence and solutions.\n\nOur Values\n\nCollaboration, Fairness Inclusivity, Independence, and Integrity\n\nFor more information on the Urban Institute, please visit https://www.urban.org .\n\nThe Opportunity:\n\nThe Health, Income, and Benefits Policy Division at the Urban Institute provides research, evaluation, and technical assistance on the implementation of health, income, and benefits-related policies at the federal, state, and local levels. Researchers assess the impact of these policies on various stakeholders and communities and seek to understand how policies can better meet their needs.\n\nThe Population and Community Health practice area is looking for a quantitative Research Assistant with strong coding and analytic problem-solving skills to support senior researchers on a large research project studying reproductive health access and experiences as well as other projects related to maternal health, the Medicaid program, access to care, guaranteed income, and policy and program evaluation.\n\nWhat You\u2019ll Do:\n\u2026",
    "pay": null,
@@ -7827,7 +7707,7 @@
    "remote": true,
    "intl": false,
    "level": "",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "url": "https://usertesting.wd12.myworkdayjobs.com/UserTesting/job/Remote---US/Insights-Partner_R-101297",
    "desc": "We\u2019re Auros\u2014the leader in human insight. Our mission is to help organizations craft exceptional customer experiences through fast, actionable feedback.\n\nWe empower teams to build the best products and experiences by embedding real human perspectives into every stage of the development process\u2014from ideation to launch. With the world\u2019s strongest participant network, AI-powered analysis, expert services, and seamless integrations, we help companies eliminate guesswork, align stakeholders, and bring customer needs into sharp focus.\n\nTrusted by more than 3,000 organizations worldwide\u2014including 75 of the Fortune 100\u2014 Auros delivers measurable business outcomes, reduces risk, and helps teams deliver with confidence. Joining our team means being part of a passionate group focused on transforming how companies understand and connect with their customers.\n\nLet\u2019s build experiences people love\u2014together.\n\nAbout UserTesting\u2019s Professional Services Team\n\nAt UserTesting, we help organizations create better experiences by bringing human insight into the decisions that shape products, services, and customer journeys. Our platform and services help companies better understand their customers, uncover opportunities, and make more confident business decisions.\n\nAbout the Insights Partner Team\n\nThe Insights Partner team is a research-fluent, business-minded customer value team focused on helping customers get more value from UserTesting\u2026",
    "pay": null,
@@ -8355,7 +8235,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "url": "https://williammary.wd12.myworkdayjobs.com/WM/job/Posting-Location---VIMS-Gloucester/Research-Scientist--Blue-Crab-Surveys-and-Ecology_JR102228",
    "desc": "Job Requisition:\n\nJR102228 Research Scientist, Blue Crab Surveys and Ecology (Open)\n\nJob Posting Title:\n\nResearch Scientist, Blue Crab Surveys and Ecology\n\nDepartment:\n\nCC00497 VIMS1 | RADV | Natural Resources\n\nJob Family:\n\nStaff - Scientist\n\nWorker Sub-Type:\n\nFixed Term (requires end date - benefited) (Fixed Term)\n\nJob Requisition Primary Location:\n\nAndrews Hall\n\nPrimary Job Posting Location:\n\nPosting Location - VIMS Gloucester\n\nJob Description Summary:\n\nSchool Mission Statement\nThe Virginia Institute of Marine Science (VIMS) has a three-part mission of research, education, and advisory service. Our over-arching goals are to:\n\u2022 Make seminal advances in understanding marine systems through research and discovery.\n\u2022 Translate research findings into practical solutions to complex issues of societal importance.\n\u2022 Provide new generations of researchers, educators, problem solvers, and managers with a coastal and marine sciences education of unsurpassed quality.\n\nUnit Mission Statement\nThe Marine Conservation Ecology (MCE) and Community Ecology (CE) Programs at VIMS conduct research on marine populations and communities to inform conservation and resource management. Research relevant to this position includes blue crab field surveys, field experiments, and mesocosm experiments supporting stock assessment, fisheries management, and conservation in Chesapeake Bay and along the U.S. Atlantic Coast.\n\nJob Description:\n\nPosition Summary\n\u2026",
    "pay": null,
