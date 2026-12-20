@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 15:57 UTC",
+ "generated": "2026-12-20 16:12 UTC",
  "locations": [
   {
    "code": "REMOTE",
@@ -24,17 +24,17 @@
   {
    "code": "DC",
    "label": "Washington DC metro",
-   "n": 30
-  },
-  {
-   "code": "MIA",
-   "label": "South Florida",
-   "n": 25
+   "n": 27
   },
   {
    "code": "PHL",
    "label": "Philadelphia area",
-   "n": 25
+   "n": 23
+  },
+  {
+   "code": "MIA",
+   "label": "South Florida",
+   "n": 22
   },
   {
    "code": "SEA",
@@ -67,13 +67,13 @@
    "n": 5
   },
   {
-   "code": "PVD",
-   "label": "Providence RI",
-   "n": 5
-  },
-  {
    "code": "AUS",
    "label": "Austin TX",
+   "n": 4
+  },
+  {
+   "code": "PVD",
+   "label": "Providence RI",
    "n": 4
   },
   {
@@ -99,7 +99,7 @@
   {
    "code": "USOTHER",
    "label": "Elsewhere in the US",
-   "n": 40
+   "n": 42
   },
   {
    "code": "INTL",
@@ -107,7 +107,7 @@
    "n": 5
   }
  ],
- "openings": 418,
+ "openings": 434,
  "universities": 27,
  "swept": 76,
  "targets": 88,
@@ -173,8 +173,8 @@
    "portal": "https://irrationallabs.com/our-team/careers/  (no ATS; the page is watched for changes)",
    "watch": {
     "url": "https://irrationallabs.com/our-team/careers/",
-    "hash": "171e65d293182792",
-    "last_changed": "2026-12-19"
+    "hash": "c98ecf89f8b1d0bd",
+    "last_changed": "2026-12-20"
    }
   },
   {
@@ -460,28 +460,6 @@
    "score": 2,
    "employer": "Brown University",
    "branch": "university",
-   "title": "Senior Research Analyst, Prospect Development",
-   "location": "Providence, RI",
-   "states": [
-    "RI"
-   ],
-   "metros": [
-    "PVD"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/South-Street-Landing/Senior-Research-Analyst_REQ209234",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "score": 2,
-   "employer": "Brown University",
-   "branch": "university",
    "title": "Senior Research Associate",
    "location": "Providence, RI",
    "states": [
@@ -515,7 +493,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Lead--User-Intelligence-Research-Operations--Manager-IC-_R1006736-1",
    "desc": "Lead, User Intelligence Research Operations (Manager IC)\n\nCapital One\u2019s Experience Design (XD) organization is focused on co-creating memorable, meaningful customer and associate experiences that build our brand with humanity and drive business advantage. As the Lead for User Intelligence Research Operations, your mission is to champion XD through unified, well-managed research operations.\n\nYou will execute the Research organization\u2019s vision: shifting from discrete, episodic UX studies to structured, connected research efforts to build cumulative user intelligence. By build systems and programs that enable the delivery of high-quality, accessible research insights at scale. This role is a blend of strategic planning and hands-on execution, working autonomously to lead change initiatives and influence across various levels of the organization to empower researchers and builders to conduct studies, leverage AI agents and skills and enable human access platforms to support discovery, rapid testing, and assessment of user experiences . This is a high-level individual contributor role that requires a mastery of project leadership, technical fluency, business acumen, and the ability to design and champion systems that elevate research and enable others to conduct ethical, efficient, and scalable research.\n\nResponsibilities:\n\n- Build Cumulative User Intelligence: Plan and lead programs that empower partners to conduct research safely and effectively\u2026",
    "pay": null,
@@ -537,7 +515,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management--Card-Account-Participant-Services_R1007975-1",
    "desc": "Manager, Product Management- Card Account Participant Services\n\nProduct Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and values to succeed as the digital revolution transforms our society and our industry.\n\nAbout the Team\n\nCome join Card Account Participant Services (CAPS) on our mission to shape the future of multi-user!! CAPS builds the backend that powers user management and user preference experiences for the Card business. We partner with teams across the Enterprise to unlock new multi-user experiences while simultaneously powering Card\u2019s state of the art data ecosystem. We are looking for PdMs who thrive when bringing clarity to ambiguous problem statements, guiding solutions with tech, shepherding diverse groups of stakeholders, and collaborating with multiple partners to bring new products and features to life.\n\nCapital One Product Framework\n\nIn this role, you\u2019ll be expected to demonstrate proficiency in five key areas which we consider to be the foundation for successful Product Management:\n\n- Human Centered - Obsesses about internal and external customer needs to reimagine and innovate product solutions\n- Business Focused - Delivers game-changing outcomes by focusing on leverage and execution excellence\u2026",
    "pay": null,
@@ -559,7 +537,7 @@
    "remote": false,
    "intl": true,
    "level": "senior",
-   "posted": "Posted 17 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Senior-User-Researcher_R1006584",
    "desc": "161 Bay Street (93021), Canada, Toronto,Toronto, Ontario,\n\nSenior User Researcher\n\nAbout Capital One Canada\n\nFor 30 years, we\u2019ve been on a mission to change banking for good. We challenge the traditional bank stereotype, fostering a culture where innovation thrives and bold ideas are celebrated. Leveraging the power of data and technology, we\u2019re where product professionals come to solve complex problems and shape customer experiences that have influence across industries.\n\nHere, you\u2019ll shape customer experiences and take transformative ownership of strategies that propel us into the future, creating value at a scale that directly accelerates our growth. If you\u2019re ready to redefine what\u2019s possible, to turn insights into experiences that make a real-world impact, this is where you can create what\u2019s next.\n\nAbout the Team\n\nCapital One\u2019s Experience Design (XD) team is dedicated to co-creating memorable, meaningful customer experiences that build our brand with humanity and drive business advantage. As a Senior UX Researcher, you will play a key role in our mission to change banking for good. We are looking for a collaborative teammate who can apply their craft and curiosity to make a real impact on our customers. We love to experiment, learn, and iterate\u2014we\u2019re excited about what\u2019s ahead, and we need your help to get there.\n\nAbout the Role\n\nAs part of the Join and Start pod, you will bring the Research organization\u2019s vision to life\u2026",
    "pay": {
@@ -861,50 +839,6 @@
   },
   {
    "score": 2,
-   "employer": "Georgetown University",
-   "branch": "university",
-   "title": "Research Associate",
-   "location": "Washington DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 10 Days Ago",
-   "url": "https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Washington-DC/Research-Associate_JR28435",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 2,
-   "employer": "Howard University",
-   "branch": "university",
-   "title": "Research Coordinator",
-   "location": "Washington DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 24 Days Ago",
-   "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Washington-DC/Research-Coordinator_JR108836-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 2,
    "employer": "ICF International",
    "branch": "applied-research",
    "title": "Survey Manager, Survey Research Science and Operations (Remote)",
@@ -924,6 +858,28 @@
    "pay": null,
    "count": 1,
    "first_seen": "2026-12-19"
+  },
+  {
+   "score": 2,
+   "employer": "ICF International",
+   "branch": "applied-research",
+   "title": "UX Researcher",
+   "location": "3 Locations",
+   "states": [
+    "OTHER"
+   ],
+   "metros": [
+    "USOTHER"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/UX-Researcher_R2603464-1",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-20"
   },
   {
    "score": 2,
@@ -2435,7 +2391,7 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 16 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-1--Population-Sciences-_R100102145",
    "desc": "",
    "pay": null,
@@ -2457,7 +2413,7 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 3 Days Ago",
+   "posted": "Posted 4 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-1---Cancer-Survivorship--Lifestyle---Behavioral-Research_R100100826",
    "desc": "",
    "pay": null,
@@ -2523,7 +2479,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-2--Genitourinary--GU-_R100102334",
    "desc": "",
    "pay": null,
@@ -2545,7 +2501,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 15 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Springs-FL/Clinical-Research-Coordinator-2---Sole-Mia_R100102916",
    "desc": "",
    "pay": null,
@@ -2567,7 +2523,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordinator-3_R100084172-1",
    "desc": "",
    "pay": null,
@@ -2589,18 +2545,18 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Participant-Specialist_R100093710",
-   "desc": "",
+   "posted": "Posted 5 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Participant-Specialist_R100100547",
+   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe University of Miami/UHealth Department of Medicine has an exciting opportunity for a Full-Time Clinical Research Participant Specialist to work in the UHealth Campus.\n\nCore Summary :\n\nThe Clinical Research Participant Specialist assists in community outreach, recruitment, enrollment, and retention of participants for clinical studies/trials. Key responsibilities of this role include scheduling assessments, completion of clinical intakes and assessments, conducting in-person and telephone interviews, and marketing clinical studies/trials.\n\nCore Responsibilities\n\n- Assists with the designs and implementation of overall recruiting strategy for clinical studies/trials.\n\n- Sources and recruits study participants by using databases, social media, hospitals, mental health clinics, shelter programs, etc.\n\n- Prescreens and evaluates candidates for study participation.\n\n- Provides analytical and well-documented recruiting reports to leadership.\n\n- Acts as a point of contact and builds influential client relationships during prescreen process. Communicates effectively with participants and referral sources.\n\n- Markets clinical trials to community and participates in community outreach events to promote study awareness. Schedules and conducts marketing presentations to various referral sources.\n\u2026",
    "pay": null,
-   "count": 3,
+   "count": 1,
    "first_seen": "2026-12-19"
   },
   {
    "score": 2,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "Clinical Research Participant Specialist - Puerto Rico",
+   "title": "Research Associate",
    "location": "Miami, FL",
    "states": [
     "FL"
@@ -2611,18 +2567,62 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 29 Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Participant-Specialist---Puerto-Rico_R100103349",
+   "posted": "Posted 5 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate_R100103950",
    "desc": "",
    "pay": null,
    "count": 1,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Research Associate 1",
+   "location": "Miami, FL +2 more",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1_R100090218",
+   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe University of Miami/UHealth Department of Psychiatry has an exciting opportunity for a full time Research Associate 1 to work in Miami, FL.\n\nThe Research Associate 1, supports research activities for the assigned division by conducting laboratory experiments on assigned research projects. Moreover, the incumbent operates with the goal of advancing his/her expertise through continued education, training, and research.\n\nCore responsibilities:\n\n- Understands and interprets research protocols and procedures.\n- Participates in the publication of significant results.\n- Maintains an overview of relevant research findings.\n- Ensures all research is undertaken according to good research practice.\n- Keeps abreast of current publications relative to methods, techniques, and developments within the area of research.\n- Collects, prepares, analyzes, dissects, and evaluates specimens or tissue cultures.\n- Operates and maintains laboratory equipment.\n- Performs a variety of routine assays, tests, and studies.\n- Performs calculations to complete research test results, collects data, and performs statistical analysis of laboratory results.\n- Adheres to University and unit-level policies and procedures and safeguards University assets.\n\nDepartment Specific Functions:\n\u2026",
+   "pay": null,
+   "count": 16,
    "first_seen": "2026-12-19"
   },
   {
    "score": 2,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "ECHO Research Associate 2",
+   "title": "Research Associate 2",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "mid",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-2_R100098682",
+   "desc": "",
+   "pay": null,
+   "count": 9,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Research Associate 2 - Biology",
    "location": "Coral Gables, FL",
    "states": [
     "FL"
@@ -2634,55 +2634,11 @@
    "intl": false,
    "level": "mid",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/ECHO-Research-Associate-2_R100096493",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Research-Associate-2---Biology_R100102466",
    "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 2,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Analyst 2- Division of Infectious Diseases",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Analyst-2--Division-of-Infectious-Diseases_R100099568-1",
-   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe University of Miami/UHealth Department of Medicine has an exciting opportunity for a full-time Research Analyst 2 to work at the UHealth campus.\n\nCore Job Summary:\n\nThe Research Analyst 2 prepares data, conducts statistical analysis, and summarizes results for a variety of research projects.\n\nCore Responsibilities:\n\n- Analyzes data and interprets research findings.\n\n- Identifies appropriate data sources to conduct and execute analyses.\n\n- Verifies accuracy and internal consistency of reports, including required state and federal reports.\n\n- Ensures proper technical documentation and preparation of tabular and written reports and gives oral presentations.\n\n- Completes surveys and reports, discipline-specific accreditation, and admission and grant proposals.\n\n- Provides feedback and assistance on honing conclusions and recommendations into actionable findings.\n\n- Adheres to University and unit-level policies and procedures and safeguards University assets.\n\nDepartment Specific Functions:\n\n- Experience working with data collection tools (Qualtrics, REDCap), including survey and project design.\n\n- Working knowledge of a programming language (Python, R)\n\n- Understanding of data management best practices (data dictionaries, codebooks, version control)\n\u2026",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 2,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Associate 1",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-1_R100102261",
-   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe University of Miami/UHealth Department of Psychiatry has an exciting opportunity for a full time Research Associate 1 to work in Miami, FL.\n\nThe Research Associate 1, supports research activities for the assigned division by conducting laboratory experiments on assigned research projects. Moreover, the incumbent operates with the goal of advancing his/her expertise through continued education, training, and research.\n\nCore responsibilities:\n\n- Understands and interprets research protocols and procedures.\n- Participates in the publication of significant results.\n- Maintains an overview of relevant research findings.\n- Ensures all research is undertaken according to good research practice.\n- Keeps abreast of current publications relative to methods, techniques, and developments within the area of research.\n- Collects, prepares, analyzes, dissects, and evaluates specimens or tissue cultures.\n- Operates and maintains laboratory equipment.\n- Performs a variety of routine assays, tests, and studies.\n- Performs calculations to complete research test results, collects data, and performs statistical analysis of laboratory results.\n- Adheres to University and unit-level policies and procedures and safeguards University assets.\n\nDepartment Specific Functions:\n\u2026",
-   "pay": null,
-   "count": 4,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "score": 2,
@@ -2710,7 +2666,7 @@
    "score": 2,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "Research Associate 2, SOM - Infectious Diseases",
+   "title": "Research Associate 2 - Psychology",
    "location": "Miami, FL",
    "states": [
     "FL"
@@ -2722,55 +2678,99 @@
    "intl": false,
    "level": "mid",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-2--SOM---Infectious-Diseases_R100091663",
-   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe department of Medicine, division of Infectious Diseases, has an exciting opportunity for a full-time Research Associate 2 to work on the UHealth campus. The Research Associate 2, SOM contributes to the University\u2019s research activities under the supervision of senior staff. Moreover, the incumbent understands, interprets, and complies with research policies and protocols.\n\nCORE JOB FUNCTIONS\n\n- Performs specialized and complex experiments/studies.\n- Participates in the publication of significant research results.\n- Advances expertise through education, training, and research.\n- Writes extramural grants/proposals to gain support when appropriate.\n- Collects, prepares, analyzes, dissects, and evaluates specimens and tissue cultures.\n- Weighs and anesthetizes laboratory animals for experiments.\n- Operates sensitive and highly complex laboratory equipment.\n- Performs calculations to complete research test results.\n- Performs photography and dark room processing.\n- Participates in training sessions and workshops.\n- Adheres to University and unit-level policies and procedures and safeguards University assets.\n\nDepartment Specific Functions\n\u2026",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-2---Psychology_R100101541",
+   "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "score": 2,
-   "employer": "University of Pennsylvania",
+   "employer": "University of Miami",
    "branch": "university",
-   "title": "Clinical Research Coordinator B",
-   "location": "Philadelphia, PA",
+   "title": "Research Associate 3",
+   "location": "Miami, FL",
    "states": [
-    "PA"
+    "FL"
    ],
    "metros": [
-    "PHL"
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 27 Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-3_R100103293",
+   "desc": "",
+   "pay": null,
+   "count": 3,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Research Associate I",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-I_R100099719",
+   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe University of Miami/UHealth Department of Neurology has an exciting opportunity for a full-time Research Associate 1, SOM to work in Miami, FL. The Research Associate 1, SOM supports research activities for the assigned division by conducting laboratory experiments on assigned research projects. Moreover, the incumbent operates with the goal of advancing his/her expertise through continued education, training, and research.\n\nCORE JOB FUNCTIONS\n\n- Understands and interprets research protocols and procedures.\n\n- Participates in the publication of significant results.\n\n- Maintains an overview of relevant research findings.\n\n- Ensures all research is undertaken according to good research practice.\n\n- Keeps abreast of current publications relative to methods, techniques, and developments within the area of research.\n\n- Collects, prepares, analyzes, dissects, and evaluates specimens or tissue cultures.\n\n- Operates and maintains laboratory equipment.\n\n- Performs a variety of routine assays, tests, and studies.\n\n- Performs calculations to complete research test results, collects data, and performs statistical analysis of laboratory results.\n\n- Adheres to University and unit-level policies and procedures and safeguards University assets.\n\nDEPARTMENT SPECIFIC JOB FUNCTIONS\n\u2026",
+   "pay": null,
+   "count": 7,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "score": 2,
+   "employer": "University of Miami",
+   "branch": "university",
+   "title": "Research Associate II",
+   "location": "Miami, FL",
+   "states": [
+    "FL"
+   ],
+   "metros": [
+    "MIA"
    ],
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 2 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/HUP/Clinical-Research-Coordinator-B_JR00131698-1",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Associate-II_R100101187",
    "desc": "",
    "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
+   "count": 3,
+   "first_seen": "2026-12-20"
   },
   {
    "score": 2,
-   "employer": "University of Pennsylvania",
+   "employer": "University of Miami",
    "branch": "university",
-   "title": "Workday Research Coordinator - Weitzman School of Design",
-   "location": "Philadelphia, PA",
+   "title": "Research Coordinator - SONHS",
+   "location": "Coral Gables, FL",
    "states": [
-    "PA"
+    "FL"
    ],
    "metros": [
-    "PHL"
+    "MIA"
    ],
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 19 Days Ago",
-   "url": "https://upenn.wd1.myworkdayjobs.com/careers-at-penn/job/Meyerson-Hall/Workday-Research-Coordinator---Weitzman-School-of-Design_JR00130687",
-   "desc": "",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Research-Coordinator---SONHS_R100102487-1",
+   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position, please review this tip sheet .\n\nThe Research Coordinator will support research activities under the direction of a principal investigator (Audrey Harkness, PhD) and a designee of the principal investigator (Jorge Limia, lab manager). Dr. Harkness leads the REACH (Research Engagement and Community Health) Equity Team which focuses on using implementation and behavioral science to address HIV, behavioral health (mental health/substance use), and healthcare disparities.\n\nThe position is full-time and in-person at the School of Nursing and Health Studies at the Coral Gables campus of the University of Miami.\n\nCORE JOB FUNCTIONS\n\n1. Researches, collects, analyzes, and synthesizes data and maintains databases/research files.\n\n2. Conducts quality assurance checks and reports on the status of research activities.\n\n3. Organizes and coordinates community working group meetings for protocol activities.\n\n4. Serves as a point of contact for community partners and participants.\n\n5. Reviews study progress, identifies areas of opportunity, and recommends solutions.\n\n6. Prepares and updates study research procedure protocols.\n\n7. Contributes to the publication and presentation of significant results and writes and edits material for publications and presentations.\n\n8. Identifies, reports, and helps problem solve protocol deviations.\n\n9\u2026",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "score": 2,
@@ -3501,7 +3501,7 @@
    "level": "entry",
    "posted": "Posted 30+ Days Ago",
    "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/121-South-Main-Street/Bilingual-Research-Assistant_REQ211624",
-   "desc": "",
+   "desc": "Job Description:\n\nPosition Purpose:\n\nThis position provides bilingual research support for a physical activity research study. The Bilingual Research Assistant is responsible for recruiting and communicating with participants; scheduling, preparing for, conducting, and documenting study visits; collecting and entering study data; monitoring participant completion of study activities; processing participant payments; and translating study materials between English and Spanish. The position requires careful adherence to research protocols, consistent follow-through, timely communication, and accurate documentation.\n\nThis position requires regular onsite work at Brown University. The work schedule varies according to participant availability and includes substantial evening hours and regularly scheduled Saturday hours. Candidates must be able to maintain this schedule consistently. This position requires travel to research and community sites.\n\nThis is a fixed term position with an end date of 7/31/27 and may be extended based upon available funding.\n\nAll offers of employment are contingent upon a criminal background check and education verification that are satisfactory to Brown University.\n\nJob Qualifications and Competencies\n\nEducation and Experience\n\n- Bachelor\u2019s Degree in psychology, public health preferred and 1 to 2 years of experience or equivalent combination of education and experience.\n\u2026",
    "pay": null,
    "count": 1,
    "first_seen": "2026-12-18"
@@ -3511,23 +3511,23 @@
    "employer": "Brown University",
    "branch": "university",
    "title": "Research Assistant",
-   "location": "RT - Massachusetts +1 more",
+   "location": "Providence, RI +1 more",
    "states": [
-    "MA",
-    "RI"
+    "RI",
+    "MA"
    ],
    "metros": [
-    "USOTHER",
-    "PVD"
+    "PVD",
+    "USOTHER"
    ],
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/RT---Massachusetts/Research-Assistant_REQ212010",
+   "posted": "Posted 2 Days Ago",
+   "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown/job/121-South-Main-Street/Research-Assistant_REQ212636",
    "desc": "",
    "pay": null,
-   "count": 4,
+   "count": 3,
    "first_seen": "2026-12-18"
   },
   {
@@ -3567,7 +3567,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 8 Days Ago",
+   "posted": "Posted 9 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Business-Manager---Talent--Development--and-Org-Insights-Intelligence-Analyst_R1003445",
    "desc": "Business Manager - Talent, Development, and Org Insights Intelligence Analyst\n\nAs a Business Analysis Manager at Capital One, you will apply your strategic and analytical skills to major company challenges. You'll team with world-class professionals to develop and test strategies that ultimately impact the bottom line. And you will do it all in a collaborative environment that values your insight, encourages you to take on new responsibility, promotes continuous learning, and rewards innovation.\n\nTeam Details:\n\nDo you want your analysis to shape how a Fortune 100 company develops its people? Talent Development and Org Insights (TDOI) builds the platform and experiences that empower every associate to discover their unique path and unlock their full potential. You'll join TDOI Intelligence \u2014 the analytical engine behind three connected experiences: Performance Assessment, Associate Growth, and Organizational Planning. Our charter is to develop data-driven insights that illuminate the path to high-impact performance and growth, and to turn complex talent and organizational data into decisions leaders can act on. This is not reporting for its own sake \u2014 the questions we frame and the patterns we surface directly shape the product agenda, defining what we build next for associates, people leaders, and organizational leaders across Capital One.\n\nGeneral Responsibilities:\n\u2026",
    "pay": null,
@@ -3589,7 +3589,7 @@
    "remote": false,
    "intl": false,
    "level": "senior",
-   "posted": "Posted 8 Days Ago",
+   "posted": "Posted 9 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Manager--Product-Management--Money-Management-Data-and-Insights_R1007226-1",
    "desc": "Manager, Product Management, Money Management Data and Insights\n\nProduct Management at Capital One is a booming, vibrant craft that requires reimagining the status quo, finding value creation opportunities, and driving innovative and sustainable customer experiences through technology. We believe our portfolio of businesses and investments in growth and transformation will result in a company with the scale, brand, capabilities, talent, and values to succeed as the digital revolution transforms our society and our industry.\n\nAbout the Team\nThe Consumer Bank Money Management team is building personalized, AI-driven experiences that help millions of customers improve their financial health. We seek to help customers spend confidently and save sustainably. As PM of Money Management Data and Insights, you'll own the data foundation and the insight experiences that help tell customers what matters about their money. That means personalized, proactive insights that reach the right customer at the right moment. It also means the data and insight platform that every other money management experience, including our conversational and agentic work, will plug into.\n\nTo get there, you'll turn customer research and behavioral data into bold product bets, then prove them with rigorous experimentation. You'll prototype with AI tools, work side by side with engineers and data scientists, and partner with design and risk to bring this to life. Success looks like customers who feel more confident about their money, and measurable gains in engagement and financial health.\n\nWhat you'll do\n\u2026",
    "pay": null,
@@ -3611,7 +3611,7 @@
    "remote": false,
    "intl": false,
    "level": "",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Regulatory-Affairs-Paralegal_R1007167",
    "desc": "Nottingham Trent House (95002), United Kingdom, Nottingham, Nottinghamshire\n\nRegulatory Affairs Paralegal\n\nJob Title: Regulatory Affairs Paralegal (Associate)\n\nLocation: Nottingham - Hybrid\n\nWorking Pattern: 3 days in-office (Tuesday-Thursday) and 2 days remote.\n\nOur Mission\n\nWe\u2019re on a mission to be a force for good in lending. Throughout our almost 30-year history, we\u2019ve consistently been recognised as a great place to work; in 2026, Capital One was officially ranked 9th in the UK\u2019s Best Workplaces\u2122 list. Hear from our team about what it\u2019s like working at Capital One UK.\n\nAbout the Role\n\nThe Regulatory Affairs Team builds and maintains strong relationships with regulators and key business partners, to ensure ongoing compliance with, and awareness of Capital One\u2019s regulatory obligations. We ensure that timely responses are provided to regulatory requests, build and maintain strong relationships with our regulators, and act as a key partner to the business to ensure ongoing regulatory compliance.\n\nTo complement our existing Regulatory Affairs Team within Legal, we\u2019re looking for a strong team player with great organisational skills, excellent communication and an eye for detail. You\u2019ll be responsible for supporting a number of key activities, including proactively managing relationships with our regulators and ensuring compliance with regulatory requirements.\n\nWhat you\u2019ll do\n\n- Coordinate and compile information requests and responses for our regulators; helping distil complex information into smaller, digestible formats\u2026",
    "pay": null,
@@ -3682,7 +3682,7 @@
    "remote": false,
    "intl": false,
    "level": "entry",
-   "posted": "Posted 16 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Research-Specialist-I---Department-of-Biological-Sciences_JR-11169",
    "desc": "JOB SUMMARY:\n\nSupport daily field and laboratory activities in a plant ecology lab. Perform work in the Clemson University Forest, including plant husbandry and experimental monitoring. Assists students taking measurements in the field and laboratory. Other duties as assigned.\n\nJOB DUTIES:\n\n5% - Data entry and reporting of field and lab tasks to the PI and graduate students.\n\n20% - Assist with laboratory and greenhouse activities. These include biomass drying and weighing, grinding and storage of plant material, and minor microscopy tasks. Will also involve assistance with lab organization and cleanliness.\n\n75% - Perform field research tasks. These include building small greenhouse structures, maintaining water lines, mowing and weeding, plant husbandry, deployment and download of field sensors, soil sampling, use of plant measurement equipment. Also includes organization and maintenance of research garden equipment.\n\nJOB CODE:\n\nED55\n\nEMPLOYEE TYPE:\n\nTemporary Grant (TGP) Staff\n\nMinimum Requirements:\n\nA high school diploma and work experience in a clinical or research setting.\n\nPreferred Requirements:\n\nLight carpentry and experience with power tools\n\nRESPONSIBILITIES:\n\nJOB KNOWLEDGE\n\nFundamental working knowledge of concepts, practices and procedures and ability to apply in varied situations.\n\nSUPERVISORY RESPONSIBILITIES\n\nNot responsible for supervising employees.\n\nBUDGETARY RESPONSIBILITIES\n\nNo fiscal responsibility for the department's budget.\n\nPHYSICAL REQUIREMENTS:\n\nStand for Prolonged Period: 50%\nWalk or move about: 50%\u2026",
    "pay": null,
@@ -4135,50 +4135,6 @@
   },
   {
    "score": 1,
-   "employer": "Georgetown University",
-   "branch": "university",
-   "title": "Research Assistant, Thrive Center for Children, Families, and Communities",
-   "location": "2115 Wisconsin Ave 6th Floor",
-   "states": [
-    "WI"
-   ],
-   "metros": [
-    "USOTHER"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 29 Days Ago",
-   "url": "https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/2115-Wisconsin-Ave-6th-Floor/Research-Assistant--Thrive-Center-for-Children-and-Families_JR26957",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-18"
-  },
-  {
-   "score": 1,
-   "employer": "Georgetown University",
-   "branch": "university",
-   "title": "Research Specialist 2",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 15 Days Ago",
-   "url": "https://georgetown.wd1.myworkdayjobs.com/Georgetown_Admin_Careers/job/Medical-Center/Research-Specialist-2_JR28359",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
    "employer": "Harvard University",
    "branch": "university",
    "title": "Research Assistant I Lab",
@@ -4240,28 +4196,6 @@
    "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Seeley-G-Mudd-Building-College-of-Medicine/Research-Assistant_JR108102",
    "desc": "",
    "pay": null,
-   "count": 3,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "Howard University",
-   "branch": "university",
-   "title": "Research Assistant/ Recovery Guide",
-   "location": "Washington, DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Seeley-G-Mudd-Building-College-of-Medicine/Research-Assistant--Recovery-Guide_JR108820",
-   "desc": "",
-   "pay": null,
    "count": 1,
    "first_seen": "2026-12-19"
   },
@@ -4289,28 +4223,6 @@
   },
   {
    "score": 1,
-   "employer": "Howard University",
-   "branch": "university",
-   "title": "Study Coordinator",
-   "location": "Washington DC",
-   "states": [
-    "DC"
-   ],
-   "metros": [
-    "DC"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://howard.wd1.myworkdayjobs.com/HU/job/Washington-DC/Study-Coordinator_JR107436-1",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
    "employer": "ICF International",
    "branch": "applied-research",
    "title": "Labor and Trade Research Specialist (Remote- DC Area)",
@@ -4324,12 +4236,56 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 2 Days Ago",
    "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Labor-and-Trade-Research-Specialist--Remote--DC-Area-_R2604138",
    "desc": "",
    "pay": null,
    "count": 1,
    "first_seen": "2026-12-19"
+  },
+  {
+   "score": 1,
+   "employer": "ICF International",
+   "branch": "applied-research",
+   "title": "Senior Quantitative & Qualitative Researcher- Remote",
+   "location": "Reston, VA",
+   "states": [
+    "VA"
+   ],
+   "metros": [
+    "DC"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 25 Days Ago",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Senior-Quantitative---Qualitative-Researcher--Remote_R2603957",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "score": 1,
+   "employer": "ICF International",
+   "branch": "applied-research",
+   "title": "Survey Team Lead",
+   "location": "Reston, VA",
+   "states": [
+    "VA"
+   ],
+   "metros": [
+    "DC"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "senior",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Survey-Team-Lead_R2603863",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-20"
   },
   {
    "score": 1,
@@ -6322,13 +6278,13 @@
    "location": "Provo, Utah, United States +2 more",
    "states": [
     "UT",
-    "IL",
-    "WA"
+    "WA",
+    "IL"
    ],
    "metros": [
     "USOTHER",
-    "CHI",
-    "SEA"
+    "SEA",
+    "CHI"
    ],
    "remote": false,
    "intl": false,
@@ -6337,10 +6293,10 @@
    "url": "https://www.qualtrics.com/careers/us/en/job/8404680?gh_jid=8404680",
    "desc": "At Qualtrics, we create software the world\u2019s best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platform\u2014we are the creators and stewards of the Experience Management category serving over 18K clients globally. Building a category takes grit, determination, and a disdain for convention\u2014but most of all it requires close-knit, high-functioning teams with an unwavering dedication to serving our customers.\n\nWhen you join one of our teams, you\u2019ll be part of a nimble group that\u2019s empowered to set aggressive goals and move fast to achieve them. Strategic risks are encouraged and complex problems are solved together, by passing the mic and iterating until the best solution comes to light.\n\nYou won\u2019t have to look to find growth opportunities\u2014ready or not, they\u2019ll find you. From retail to government to healthcare, we\u2019re on a mission to bring humanity, connection, and empathy back to business. Join over 5,000 people across the globe who think that\u2019s work worth doing.\n\nPrincipal Research Manager\n\nWhy We Have This Role\n\nThe Research Manager plays an important role in helping Qualtrics customers realize measurable value from their research programs through strong research delivery, client partnership, and account support. In this role, you will independently manage small to mid-size customer relationships, one-off research programs, and moderately complex projects while also supporting senior Research Managers on larger or more strategic accounts\u2026",
    "pay": {
-    "min": 73500,
-    "max": 89000,
+    "min": 79500,
+    "max": 96500,
     "period": "year",
-    "label": "$74k - $89k"
+    "label": "$80k - $96k"
    },
    "count": 3,
    "first_seen": "2026-11-20"
@@ -6891,28 +6847,6 @@
    "score": 1,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "Advanced Practice Provider Clinical Research - Hematology/ Lymphoma Medicine - Full Time",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Advanced-Practice-Provider---Hematology-Medicine---Full-Time_R100102656",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
    "title": "Clinical Research Coordiantor 2",
    "location": "Miami, FL",
    "states": [
@@ -6924,7 +6858,7 @@
    "remote": false,
    "intl": false,
    "level": "mid",
-   "posted": "Posted 11 Days Ago",
+   "posted": "Posted 12 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Coordiantor-2_R100103628",
    "desc": "",
    "pay": null,
@@ -6935,7 +6869,7 @@
    "score": 1,
    "employer": "University of Miami",
    "branch": "university",
-   "title": "Clinical Research Data Specialist",
+   "title": "Core Facility Research Specialist 2 - Research Lab",
    "location": "Miami, FL",
    "states": [
     "FL"
@@ -6947,143 +6881,11 @@
    "intl": false,
    "level": "mid",
    "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Data-Specialist_R100101532",
-   "desc": "",
-   "pay": null,
-   "count": 2,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Clinical Research Data Specialist 2",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "mid",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Data-Specialist_R100089562",
+   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Core-Facility-Research-Specialist-2---Research-Lab_R100097234",
    "desc": "",
    "pay": null,
    "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Project Manager, Clinical Research",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 12 Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Project-Manager--Clinical-Research_R100099146",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Assistant - TMP",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant---TMP_R100078200",
-   "desc": "Current Employees:\n\nIf you are a current Staff, Faculty or Temporary employee at the University of Miami, please click here to log in to Workday to use the internal application process. To learn how to apply for a faculty or staff position using the Career worklet, please review this tip sheet .\n\n- Sets up and operates various scientific apparatus and makes minor repairs.\n- Prepares correspondence and answers phones.\n- Formulates and maintains bibliographies and completes applications and forms.\n- Orders laboratory supplies and maintains culture media reagents.\n- Reviews and edits various materials for publication and prepares publication schedules.\n- Maintains appropriate logs, records, and study notebooks.\n- Adheres to University and unit-level policies and procedures and safeguards University assets.\n\nThe University of Miami offers competitive salaries and a comprehensive benefits package including medical, dental, tuition remission and more.\n\nUHealth-University of Miami Health System, South Florida's only university-based health system, provides leading-edge patient care powered by the ground breaking research and medical education at the Miller School of Medicine. As an academic medical center, we are proud to serve South Florida, Latin America and the Caribbean. Our physicians represent more than 100 specialties and sub-specialties, and have more than one million patient encounters each year. Our tradition of excellence has earned worldwide recognition for outstanding teaching, research and patient care. We're the challenge you've been looking for.\n\u2026",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Assistant 1",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-1_R100098289",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Assistant 3",
-   "location": "Miami, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "senior",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-3_R100098291",
-   "desc": "",
-   "pay": null,
-   "count": 2,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "score": 1,
-   "employer": "University of Miami",
-   "branch": "university",
-   "title": "Research Assistant \u2013 Hispanic LGB Youth & Families",
-   "location": "Coral Gables, FL",
-   "states": [
-    "FL"
-   ],
-   "metros": [
-    "MIA"
-   ],
-   "remote": false,
-   "intl": false,
-   "level": "entry",
-   "posted": "Posted 30+ Days Ago",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Coral-Gables-FL/Research-Assistant---Hispanic-LGB-Youth---Families_R100091396",
-   "desc": "",
-   "pay": null,
-   "count": 1,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "score": 1,
@@ -7100,7 +6902,7 @@
    "remote": false,
    "intl": false,
    "level": "",
-   "posted": "Posted 16 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Clinical-Research-Regulatory-Openings-SCCC_R100062688",
    "desc": "",
    "pay": null,
@@ -7216,6 +7018,50 @@
    "pay": null,
    "count": 3,
    "first_seen": ""
+  },
+  {
+   "score": 1,
+   "employer": "Urban Institute",
+   "branch": "applied-research",
+   "title": "Research Assistant (Family and Financial Well-Being)",
+   "location": "The Urban Institute (DC)",
+   "states": [
+    "DC"
+   ],
+   "metros": [
+    "USOTHER"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 20 Days Ago",
+   "url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant--Family-and-Financial-Well-Being-_R-801663-1",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "score": 1,
+   "employer": "Urban Institute",
+   "branch": "applied-research",
+   "title": "Research Assistant \u2013 Quantitative (Health, Income, and Benefits Policy Division)",
+   "location": "The Urban Institute (DC)",
+   "states": [
+    "DC"
+   ],
+   "metros": [
+    "USOTHER"
+   ],
+   "remote": false,
+   "intl": false,
+   "level": "entry",
+   "posted": "Posted 30+ Days Ago",
+   "url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655",
+   "desc": "",
+   "pay": null,
+   "count": 1,
+   "first_seen": "2026-12-20"
   },
   {
    "score": 1,
